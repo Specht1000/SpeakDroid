@@ -1,0 +1,48 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "audio/droid_audio.c"
+        "buttons/droid_buttons.c"
+        "commands/droid_commands.c"
+        "voice/droid_voice.c"
+        "led/droid_led.c"
+
+    INCLUDE_DIRS
+        "."
+        "audio"
+        "buttons"
+        "include"
+        "commands"
+        "voice"
+        "led"
+
+    REQUIRES
+        hardware_driver
+        espressif__esp_codec_dev
+        espressif__esp-sr
+        esp_hw_support
+        esp_timer
+        driver
+
+    EMBED_FILES
+        "assets/blast-em-101soundboards.wav"
+        "assets/charge-101soundboards.wav"
+        "assets/cut-chatter-101soundboards.wav"
+        "assets/dont-even-think-101soundboards.wav"
+        "assets/hold-it-101soundboards.wav"
+        "assets/huh-101soundboards.wav"
+        "assets/my-programming-101soundboards.wav"
+        "assets/no-101soundboards.wav"
+        "assets/oh-no-101soundboards.wav"
+        "assets/ouch-101soundboards.wav"
+        "assets/prepare-fire-101soundboards.wav"
+        "assets/problem-101soundboards.wav"
+        "assets/roger-roger-101soundboards.wav"
+        "assets/said-hold-it-101soundboards.wav"
+        "assets/scream-101soundboards.wav"
+        "assets/stupid-astro-droid-101soundboards.wav"
+        "assets/surrender-jedi-101soundboards.wav"
+        "assets/uh-oh-101soundboards.wav"
+        "assets/what-was-that-101soundboards.wav"
+        "assets/youre-welcome-101soundboards.wav"
+)

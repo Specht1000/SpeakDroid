@@ -1,0 +1,22 @@
+# Build
+build/
+
+# VSCode
+.vscode/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+
+# ESP-IDF
+sdkconfig.old
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Python
+__pycache__/
+
+# Logs
+*.log
